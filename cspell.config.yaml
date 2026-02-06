@@ -1,0 +1,11 @@
+version: "0.2"
+ignorePaths: []
+dictionaryDefinitions: []
+dictionaries: []
+words:
+  - Cfmakeraw
+  - Tcgetattr
+  - Tcsetattr
+  - Winsize
+ignoreWords: []
+import: []
